@@ -17,7 +17,7 @@ sin usar APIs externas de pago.
 Desde PowerShell o Git Bash, entra en la carpeta del proyecto:
 
 ```bash
-cd "C:/Users/lgmon/Documents/Codex/2026-05-18/files-mentioned-by-the-user-proyecto"
+cd Proyecto-RAG
 ```
 
 Descarga los modelos de Ollama:
@@ -135,4 +135,3 @@ Cuando el usuario hace una pregunta, el sistema la convierte en un embedding y
 busca en ChromaDB los fragmentos mas parecidos. Despues construye un prompt con
 esos fragmentos y pide a Ollama que genere una respuesta en espanol usando solo
 el contexto recuperado.
-
